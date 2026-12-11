@@ -50,7 +50,9 @@ a {
 /* ═══════════════════════════════════════════════════════════ */
 .hero {
   position: relative;
-  height: 100vh;
+  height: 100vh; /* Fallback */
+  height: 100dvh; /* FIX: Dynamic Viewport Height para móviles */
+  min-height: 600px; /* Evita que se aplaste en horizontal */
   width: 100%;
   overflow: hidden;
   display: flex;
@@ -109,33 +111,10 @@ a {
   border-width: 0;
 }
 
-.bracket.top-left {
-  top: 30px;
-  left: 30px;
-  border-top-width: 2px;
-  border-left-width: 2px;
-}
-
-.bracket.top-right {
-  top: 30px;
-  right: 30px;
-  border-top-width: 2px;
-  border-right-width: 2px;
-}
-
-.bracket.bottom-left {
-  bottom: 30px;
-  left: 30px;
-  border-bottom-width: 2px;
-  border-left-width: 2px;
-}
-
-.bracket.bottom-right {
-  bottom: 30px;
-  right: 30px;
-  border-bottom-width: 2px;
-  border-right-width: 2px;
-}
+.bracket.top-left { top: 30px; left: 30px; border-top-width: 2px; border-left-width: 2px; }
+.bracket.top-right { top: 30px; right: 30px; border-top-width: 2px; border-right-width: 2px; }
+.bracket.bottom-left { bottom: 30px; left: 30px; border-bottom-width: 2px; border-left-width: 2px; }
+.bracket.bottom-right { bottom: 30px; right: 30px; border-bottom-width: 2px; border-right-width: 2px; }
 
 /* Nav */
 .hero-nav {
@@ -167,9 +146,7 @@ a {
   transition: opacity 0.3s;
 }
 
-.nav-links a:hover {
-  opacity: 0.6;
-}
+.nav-links a:hover { opacity: 0.6; }
 
 /* Hero Content */
 .hero-content {
@@ -223,9 +200,7 @@ a {
   gap: 15px;
 }
 
-.camera-icon {
-  font-size: 1.2rem;
-}
+.camera-icon { font-size: 1.2rem; }
 
 .hero-cta {
   font-family: var(--font-mono);
@@ -234,9 +209,7 @@ a {
   transition: opacity 0.3s;
 }
 
-.hero-cta:hover {
-  opacity: 0.6;
-}
+.hero-cta:hover { opacity: 0.6; }
 
 /* ═══════════════════════════════════════════════════════════ */
 /* PORTFOLIO */
@@ -245,9 +218,7 @@ a {
   padding: 120px 60px;
 }
 
-.section-header {
-  margin-bottom: 80px;
-}
+.section-header { margin-bottom: 80px; }
 
 .section-header h2 {
   font-family: var(--font-display);
@@ -283,9 +254,7 @@ a {
   transition: transform 0.6s ease;
 }
 
-.portfolio-item:hover img {
-  transform: scale(1.05);
-}
+.portfolio-item:hover img { transform: scale(1.05); }
 
 .portfolio-overlay {
   position: absolute;
@@ -301,9 +270,7 @@ a {
   transition: opacity 0.3s;
 }
 
-.portfolio-item:hover .portfolio-overlay {
-  opacity: 1;
-}
+.portfolio-item:hover .portfolio-overlay { opacity: 1; }
 
 .item-number {
   font-family: var(--font-mono);
@@ -337,9 +304,7 @@ a {
   margin-bottom: 60px;
 }
 
-.about-text {
-  max-width: 800px;
-}
+.about-text { max-width: 800px; }
 
 .about-text p {
   font-size: 1.1rem;
@@ -351,9 +316,7 @@ a {
 /* ═══════════════════════════════════════════════════════════ */
 /* CONTACT */
 /* ═══════════════════════════════════════════════════════════ */
-.contact {
-  padding: 120px 60px;
-}
+.contact { padding: 120px 60px; }
 
 .contact-content h2 {
   font-family: var(--font-display);
@@ -392,9 +355,7 @@ a {
   transition: opacity 0.3s;
 }
 
-.contact-item a:hover {
-  opacity: 0.6;
-}
+.contact-item a:hover { opacity: 0.6; }
 
 /* ═══════════════════════════════════════════════════════════ */
 /* FOOTER */
@@ -430,9 +391,7 @@ a {
   transition: opacity 0.3s;
 }
 
-.footer-nav a:hover {
-  opacity: 0.6;
-}
+.footer-nav a:hover { opacity: 0.6; }
 
 .footer-copy {
   font-family: var(--font-mono);
@@ -459,9 +418,7 @@ a {
   padding: 40px;
 }
 
-.lightbox.active {
-  display: flex;
-}
+.lightbox.active { display: flex; }
 
 .lightbox-close {
   position: absolute;
@@ -489,64 +446,64 @@ a {
 }
 
 /* ═══════════════════════════════════════════════════════════ */
-/* RESPONSIVE */
+/* RESPONSIVE: TABLET Y MÓVIL GRANDE */
 /* ═══════════════════════════════════════════════════════════ */
 @media (max-width: 768px) {
-  .hero-nav,
-  .hero-content,
-  .hero-footer,
-  .portfolio,
-  .about,
-  .contact,
-  .footer {
-    padding-left: 30px;
-    padding-right: 30px;
+  .hero-nav, .hero-content, .hero-footer, 
+  .portfolio, .about, .contact, .footer {
+    padding-left: 20px;
+    padding-right: 20px;
   }
   
-  .hero-nav {
-    padding-top: 30px;
+  .hero-nav { padding-top: 20px; padding-bottom: 20px; }
+  
+  .nav-links { gap: 15px; }
+  .nav-links a { font-size: 0.75rem; letter-spacing: 0.1em; }
+
+  .hero-content { margin-bottom: 40px; }
+  .hero-title { font-size: clamp(3rem, 18vw, 6rem); margin-bottom: 15px; }
+  .hero-tagline { font-size: 0.8rem; letter-spacing: 0.15em; line-height: 1.5; }
+  .hero-label { font-size: 0.75rem; letter-spacing: 0.2em; }
+
+  .hero-footer { 
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 20px; 
     padding-bottom: 30px;
   }
+
+  .bracket { width: 20px; height: 20px; }
+  .bracket.top-left { top: 15px; left: 15px; }
+  .bracket.top-right { top: 15px; right: 15px; }
+  .bracket.bottom-left { bottom: 15px; left: 15px; }
+  .bracket.bottom-right { bottom: 15px; right: 15px; }
+
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); gap: 15px; }
   
-  .nav-links {
-    gap: 20px;
-  }
-  
-  .portfolio-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-  }
-  
+  /* FIX: Desactivar truco de centrado en grids de 2 columnas */
   .portfolio-grid .portfolio-item:last-child:nth-child(3n+1) {
-    grid-column: auto;
+    grid-column: auto; 
   }
-  
-  .contact-info {
-    flex-direction: column;
-    gap: 30px;
-  }
-  
-  .footer-content {
-    flex-direction: column;
-    text-align: center;
-  }
-  
-  .bracket {
-    width: 25px;
-    height: 25px;
-  }
+
+  .contact-info { flex-direction: column; gap: 20px; }
+  .footer-content { flex-direction: column; text-align: center; }
 }
 
+/* ═══════════════════════════════════════════════════════════ */
+/* RESPONSIVE: MÓVIL PEQUEÑO (iPhone SE, etc.) */
+/* ═══════════════════════════════════════════════════════════ */
 @media (max-width: 480px) {
-  .portfolio-grid {
-    grid-template-columns: 1fr;
-  }
+  .portfolio-grid { grid-template-columns: 1fr; }
   
-  .nav-links {
-    gap: 15px;
-  }
+  /* FIX: Reducir altura para evitar fatiga de scroll */
+  .portfolio-item { aspect-ratio: 4/5; } 
   
-  .nav-links a {
-    font-size: 0.75rem;
-  }
+  .portfolio-grid .portfolio-item:last-child { grid-column: 1 / -1; }
+
+  .nav-links { gap: 10px; }
+  .logo { font-size: 1rem; }
+  .hero-categories { font-size: 0.7rem; flex-wrap: wrap; }
+  
+  .lightbox { padding: 10px; }
+  .lightbox-close { top: 15px; right: 15px; font-size: 1.5rem; }
 }
