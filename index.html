@@ -3,187 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Roxana - Photography Portfolio. Capturing reality in a different way. Fotografía, arte y cultura.">
-  <meta name="keywords" content="fotografía, portfolio, arte, cultura, retratos, street photography, La Habana">
-  <meta property="og:title" content="Roxana — Photography Portfolio">
-  <meta property="og:description" content="Capturing reality in a different way">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="ROXSTAR — Fotografía urbana, retrato y cultura visual. Una mirada fuera del marco.">
+  <meta name="keywords" content="ROXSTAR, fotografía, street photography, retrato, underground, grunge, La Habana">
+  <meta property="og:title" content="ROXSTAR — Photography">
+  <meta property="og:description" content="Una mirada fuera del marco. Fotografía, calle y cultura visual.">
   <meta property="og:type" content="website">
-  <title>Roxana — Photography Portfolio</title>
-  
-  <!-- Google Fonts -->
+  <title>ROXSTAR — Photography</title>
+  <link rel="icon" type="image/png" href="assets/images/roxstar-favicon-n.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <!-- HERO -->
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <section class="hero" id="home">
-    <div class="hero-bg">
-      <img src="assets/images/hero.jpg" alt="Roxana — Autorretrato" loading="eager">
-    </div>
-    
-    <!-- Marcos tipo visor de cámara -->
-    <div class="corner-brackets">
-      <span class="bracket top-left"></span>
-      <span class="bracket top-right"></span>
-      <span class="bracket bottom-left"></span>
-      <span class="bracket bottom-right"></span>
-    </div>
-
-    <nav class="hero-nav">
-      <span class="logo">ROXANA</span>
-      <ul class="nav-links">
-        <li><a href="#portfolio">PHOTO</a></li>
-        <li><a href="#about">ABOUT</a></li>
-        <li><a href="#contact">CONTACT</a></li>
-      </ul>
+  <header class="site-header">
+    <a class="header-mark" href="#home" aria-label="ROXSTAR, inicio">
+      <img src="assets/images/roxstar-logo-w.png" alt="ROXSTAR Photography">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal">
+      <a href="#portfolio">TRABAJOS <span>01</span></a>
+      <a href="#about">MANIFIESTO <span>02</span></a>
+      <a href="#contact">CONTACTO <span>03</span></a>
     </nav>
+  </header>
 
-    <div class="hero-content">
-      <p class="hero-label">PHOTOGRAPHY PORTFOLIO</p>
-      <h1 class="hero-title">ROXANA</h1>
-      <p class="hero-tagline">CAPTURING REALITY<br>IN A DIFFERENT WAY</p>
-    </div>
-
-    <div class="hero-footer">
-      <div class="hero-categories">
-        <span class="camera-icon">📷</span>
-        <span>FOTOGRAFÍA / ARTE / CULTURA</span>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-image">
+        <img src="assets/images/photo-03.jpg" alt="Escena urbana fotografiada desde un ángulo bajo" fetchpriority="high">
       </div>
-      <a href="#portfolio" class="hero-cta">EXPLORE →</a>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <!-- PORTFOLIO -->
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <section class="portfolio" id="portfolio">
-    <div class="section-header">
-      <h2>PORTFOLIO</h2>
-      <p class="section-subtitle">Selected Works — 2024/2026</p>
-    </div>
-
-    <div class="portfolio-grid">
-      <article class="portfolio-item" data-number="01">
-        <img src="assets/images/photo-01.jpg" alt="Retrato urbano en blanco y negro con motion blur" loading="lazy">
-        <div class="portfolio-overlay">
-          <span class="item-number">01</span>
-          <span class="item-title">Urban Motion</span>
-        </div>
-      </article>
-
-      <article class="portfolio-item" data-number="02">
-        <img src="assets/images/photo-02.jpg" alt="Retrato B/N frente a Club Man" loading="lazy">
-        <div class="portfolio-overlay">
-          <span class="item-number">02</span>
-          <span class="item-title">Street Portrait</span>
-        </div>
-      </article>
-
-      <article class="portfolio-item" data-number="03">
-        <img src="assets/images/photo-03.jpg" alt="Contrapicado urbano en La Habana" loading="lazy">
-        <div class="portfolio-overlay">
-          <span class="item-number">03</span>
-          <span class="item-title">Havana Streets</span>
-        </div>
-      </article>
-
-      <article class="portfolio-item" data-number="04">
-        <img src="assets/images/photo-04.jpg" alt="Retrato con estética film en tobogán verde" loading="lazy">
-        <div class="portfolio-overlay">
-          <span class="item-number">04</span>
-          <span class="item-title">Analog Youth</span>
-        </div>
-      </article>
-
-      <article class="portfolio-item" data-number="05">
-        <img src="assets/images/photo-05.jpg" alt="Retrato editorial en bar" loading="lazy">
-        <div class="portfolio-overlay">
-          <span class="item-number">05</span>
-          <span class="item-title">Night Portrait</span>
-        </div>
-      </article>
-
-      <article class="portfolio-item" data-number="06">
-        <img src="assets/images/photo-06.jpg" alt="Mujer en vestido blanco en ventana de piedra" loading="lazy">
-        <div class="portfolio-overlay">
-          <span class="item-number">06</span>
-          <span class="item-title">Classic Frame</span>
-        </div>
-      </article>
-
-      <article class="portfolio-item" data-number="07">
-        <img src="assets/images/photo-07.jpg" alt="Foto 7 del portfolio" loading="lazy">
-        <div class="portfolio-overlay">
-          <span class="item-number">07</span>
-          <span class="item-title">Untitled</span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <!-- ABOUT -->
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <section class="about" id="about">
-    <div class="about-content">
-      <h2>ABOUT</h2>
-      <div class="about-text">
-        <p>Soy Roxana. Fotógrafa.</p>
-        <p>No busco la foto perfecta, busco la foto verdadera. Trabajo mucho en la calle, con gente real, en luz natural o en la luz rara de un bar a las dos de la mañana. Me gusta el grano, el movimiento, lo que se escapa del encuadre.</p>
-        <p>Si te ves en alguna de mis fotos, probablemente sea porque algo en ti no estaba posando.</p>
-        <p>Escríbeme si quieres hacer algo juntos.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <!-- CONTACT -->
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <section class="contact" id="contact">
-    <div class="contact-content">
-      <h2>CONTACT</h2>
-      <p class="contact-intro">¿Tienes un proyecto en mente? Hablemos.</p>
-      
-      <div class="contact-info">
-        <div class="contact-item">
-          <span class="contact-label">INSTAGRAM</span>
-          <a href="https://www.instagram.com/r.o.x.s.t.a.r_?avpt=MWxrMGIxbTNraTZmdA==" target="_blank" rel="noopener">@r.o.x.s.t.a.r_</a>
-        </div>
-        <div class="contact-item">
-          <span class="contact-label">WHATSAPP</span>
-          <a href="https://wa.me/5359219811" target="_blank" rel="noopener">+53 5 9219811</a>
+      <div class="hero-shade"></div>
+      <div class="frame-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="hero-meta mono"><span>HABANA / CUBA</span><span>FOTOGRAFÍA INDEPENDIENTE</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="red-dot"></span> FOTOGRAFÍA · CALLE · CULTURA</p>
+        <h1 id="hero-title">NO TODO<br>ESTÁ <em>POSANDO.</em></h1>
+        <div class="hero-bottom">
+          <p>Una mirada fuera del marco.<br>Imágenes con pulso propio.</p>
+          <a class="circle-link" href="#portfolio" aria-label="Explorar trabajos"><span>↓</span></a>
         </div>
       </div>
-    </div>
-  </section>
+      <div class="hero-index mono">RS—001 / 2026</div>
+    </section>
 
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <!-- FOOTER -->
-  <!-- ═══════════════════════════════════════════════════════════ -->
-  <footer class="footer">
-    <div class="footer-content">
-      <span class="footer-logo">ROXANA</span>
-      <nav class="footer-nav">
-        <a href="#home">HOME</a>
-        <a href="#portfolio">PHOTO</a>
-        <a href="#about">ABOUT</a>
-        <a href="#contact">CONTACT</a>
-      </nav>
-      <span class="footer-copy">© 2026 ROXANA. ALL RIGHTS RESERVED.</span>
-    </div>
+    <section class="portfolio section-wrap" id="portfolio">
+      <div class="section-topline mono"><span>01 — ARCHIVO VISUAL</span><span>SELECCIÓN / 2024—2026</span></div>
+      <div class="section-heading">
+        <h2>TRABAJOS<span class="heading-mark">✳</span></h2>
+        <p>Fragmentos de calle,<br>personas y momentos.</p>
+      </div>
+
+      <div class="portfolio-grid">
+        <button class="portfolio-item item-tall" type="button" data-number="01" data-title="Urban Motion">
+          <img src="assets/images/photo-01.jpg" alt="Retrato urbano en blanco y negro con movimiento" loading="lazy">
+          <span class="item-overlay"><span class="item-number mono">01 / 07</span><span class="item-title">URBAN MOTION ↗</span></span>
+        </button>
+        <button class="portfolio-item item-offset" type="button" data-number="02" data-title="Street Portrait">
+          <img src="assets/images/photo-02.jpg" alt="Retrato callejero frente a Club Man" loading="lazy">
+          <span class="item-overlay"><span class="item-number mono">02 / 07</span><span class="item-title">STREET PORTRAIT ↗</span></span>
+        </button>
+        <button class="portfolio-item" type="button" data-number="03" data-title="Havana Streets">
+          <img src="assets/images/photo-03.jpg" alt="Contrapicado urbano en La Habana" loading="lazy">
+          <span class="item-overlay"><span class="item-number mono">03 / 07</span><span class="item-title">HAVANA STREETS ↗</span></span>
+        </button>
+        <button class="portfolio-item item-offset" type="button" data-number="04" data-title="Analog Youth">
+          <img src="assets/images/photo-04.jpg" alt="Retrato editorial con estética analógica" loading="lazy">
+          <span class="item-overlay"><span class="item-number mono">04 / 07</span><span class="item-title">ANALOG YOUTH ↗</span></span>
+        </button>
+        <button class="portfolio-item" type="button" data-number="05" data-title="Night Portrait">
+          <img src="assets/images/photo-05.jpg" alt="Retrato nocturno en un bar" loading="lazy">
+          <span class="item-overlay"><span class="item-number mono">05 / 07</span><span class="item-title">NIGHT PORTRAIT ↗</span></span>
+        </button>
+        <button class="portfolio-item item-wide" type="button" data-number="06" data-title="Classic Frame">
+          <img src="assets/images/photo-06.jpg" alt="Figura vestida de blanco en una ventana de piedra" loading="lazy">
+          <span class="item-overlay"><span class="item-number mono">06 / 07</span><span class="item-title">CLASSIC FRAME ↗</span></span>
+        </button>
+        <button class="portfolio-item item-last" type="button" data-number="07" data-title="Untitled">
+          <img src="assets/images/photo-07.jpg" alt="Retrato experimental con iluminación azul y naranja" loading="lazy">
+          <span class="item-overlay"><span class="item-number mono">07 / 07</span><span class="item-title">UNTITLED ↗</span></span>
+        </button>
+      </div>
+      <div class="archive-end mono"><span>FIN DEL ARCHIVO</span><span>7 IMÁGENES / Y AÚN HAY MÁS</span></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-stamp"><img src="assets/images/roxstar-favicon-b.png" alt="" aria-hidden="true"></div>
+      <div class="section-topline mono"><span>02 — DECLARACIÓN</span><span>DETRÁS DEL LENTE</span></div>
+      <div class="about-layout">
+        <h2>NO BUSCO<br>LA FOTO<br><em>PERFECTA.</em></h2>
+        <div class="about-copy">
+          <p class="about-lead">Busco la foto verdadera.</p>
+          <p>Soy Roxana. Fotógrafa. Trabajo con gente real, en la calle, en la luz natural o en esa luz extraña de un bar de madrugada. Me interesa el grano, el movimiento y todo lo que se escapa del encuadre.</p>
+          <p>No persigo poses perfectas. Me interesan los gestos, las contradicciones y esos segundos en los que alguien simplemente es.</p>
+          <p class="about-sign mono">— ROXSTAR</p>
+        </div>
+      </div>
+      <div class="about-bottom mono"><span>OBSERVAR / SENTIR / DISPARAR</span><span>INDEPENDIENTE POR NATURALEZA</span></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="section-topline mono"><span>03 — CONEXIÓN</span><span>TRABAJEMOS JUNTOS</span></div>
+      <div class="contact-layout">
+        <div>
+          <p class="eyebrow"><span class="red-dot"></span> ¿TIENES ALGO EN MENTE?</p>
+          <h2>HAGAMOS<br><em>RUIDO.</em></h2>
+        </div>
+        <div class="contact-side">
+          <p>Retratos, proyectos editoriales, colaboraciones y cualquier idea que merezca convertirse en imagen.</p>
+          <a class="contact-cta" href="https://wa.me/5359219811" target="_blank" rel="noopener noreferrer">HABLEMOS POR WHATSAPP <span>↗</span></a>
+          <a class="instagram-link" href="https://www.instagram.com/r.o.x.s.t.a.r_/" target="_blank" rel="noopener noreferrer">@R.O.X.S.T.A.R_ EN INSTAGRAM ↗</a>
+        </div>
+      </div>
+      <div class="contact-bottom mono"><span>HABANA, CUBA</span><span>DM / COLLAB / PHOTO</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-logo" href="#home"><img src="assets/images/roxstar-logo-w.png" alt="ROXSTAR"></a>
+    <span class="footer-note mono">UNA MIRADA FUERA DEL MARCO.</span>
+    <span class="footer-copy mono">© <span id="year">2026</span> ROXSTAR</span>
   </footer>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox">
-    <button class="lightbox-close" aria-label="Cerrar">✕</button>
-    <img src="" alt="" class="lightbox-img">
-    <span class="lightbox-caption"></span>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Cerrar imagen">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Fotografía anterior">←</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption mono"></figcaption>
+    </figure>
+    <button class="lightbox-next" type="button" aria-label="Fotografía siguiente">→</button>
   </div>
 
   <script src="script.js"></script>
